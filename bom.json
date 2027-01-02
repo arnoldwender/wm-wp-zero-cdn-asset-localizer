@@ -1,0 +1,41 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-19T09:56:00Z",
+    "component": {
+      "type": "application",
+      "name": "wm-zero-cdn-asset-localizer",
+      "version": "1.2.5",
+      "description": "Checks the front page for Google Fonts, Font Awesome, cdnjs, jsDelivr and unpkg references and downloads a Google Fonts stylesheet with its WOFF2 files to the site's own uploads folder. Replacing the remote link in the theme stays a manual step.",
+      "supplier": {
+        "name": "Arnold Wender",
+        "url": [
+          "https://arnoldwender.com"
+        ],
+        "contact": [
+          {
+            "name": "Arnold Wender",
+            "email": "mail@arnoldwender.com"
+          }
+        ]
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:wordpress/wm-zero-cdn-asset-localizer@1.2.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d1d0fdc6e6b8194178f531d4a1790b7ff18ed7c2da8222eeffce9124128d4694"
+        }
+      ]
+    }
+  },
+  "components": []
+}
